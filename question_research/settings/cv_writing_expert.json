@@ -147,5 +147,69 @@
     "job interview",
     "résumé",
     "ats resume"
+  ],
+  "recency": {
+    "reddit_days": 180,
+    "quora_days": 365,
+    "linkedin_days": 365,
+    "lemmy_days": 365
+  },
+  "linkedin": {
+    "queries": [
+      "how to write a CV",
+      "CV tips UK",
+      "CV for Dubai UAE",
+      "CV Saudi Arabia Vision 2030",
+      "ATS friendly CV",
+      "career change CV"
+    ],
+    "paths": [
+      "posts",
+      "pulse"
+    ]
+  },
+  "extended_relevance_terms": [
+    "career change",
+    "career changer",
+    "job in dubai",
+    "job in saudi",
+    "vision 2030",
+    "recruiter",
+    "hiring manager",
+    "job market",
+    "job seeker"
+  ],
+  "promo_communities": [
+    "CVMakerYou",
+    "FormatCV",
+    "AIResumeMaker",
+    "EnhancvResumes",
+    "GoogleDocsResumes",
+    "ResumeHackers",
+    "ResumeCreators",
+    "ResumeExperts",
+    "CVizza",
+    "ResumeOptimizations",
+    "ResumeUp",
+    "ResumeHelp",
+    "SideProject",
+    "WritingHelp_service",
+    "CollegeHomeworkTips"
+  ],
+  "non_english_communities": [
+    "karir",
+    "ayudamexico",
+    "empleos_AR",
+    "devsarg",
+    "emploi",
+    "sweden",
+    "dkkarriere",
+    "ItaliaCareerAdvice",
+    "LibreOpinion",
+    "aviscv",
+    "SaudiProfessionals"
+  ],
+  "own_post_markers": [
+    "Paul Hedges"
   ]
 }

@@ -47,12 +47,17 @@ def score(row, settings):
     """Return (total, parts). row needs: ai_mentions, ai_volume, comments, age_days, title, community, signals."""
     parts = {}
     mentions, volume = row.get("ai_mentions") or 0, row.get("ai_volume") or 0
-    parts["ai"] = 0 if not mentions else (
-        10 + 15 * min(1, math.log10(1 + mentions) / 1.5) + 20 * min(1, math.log10(1 + volume) / 4.5))
+    if mentions:
+        parts["ai"] = 10 + 15 * min(1, math.log10(1 + mentions) / 1.5) + 20 * min(1, math.log10(1 + volume) / 4.5)
+    else:  # not yet cited: up to 20 from the similarity estimate (0 to 100) in place of recorded citations
+        parts["ai"] = 20 * (row.get("similarity") or 0) / 100
     comments = row.get("comments")
-    parts["engagement"] = 8 if comments is None else 25 * min(1, math.log10(1 + comments) / 2.5)
+    if comments is None:
+        parts["engagement"] = 8
+    else:  # rises to full marks at 25 comments, then fades: an answer is easily buried in a very busy thread
+        parts["engagement"] = 25 * min(1, math.log10(1 + comments) / math.log10(26)) * (1 if comments <= 60 else max(0.4, 1 - (comments - 60) / 600))
     age = row.get("age_days")
-    parts["recency"] = 4 if age is None else 10 if age <= 90 else 6 if age <= 365 else 2
+    parts["recency"] = 5 if age is None else 10 if age <= 30 else 8 if age <= 90 else 6 if age <= 180 else 3 if age <= 365 else 1
     fit = 10 if has_term(row["title"], settings["relevance_terms"]) or row.get("community") in settings.get("relevant_communities", []) else 0
     fit += 5 if row.get("signals") or row.get("cited_in") else 0
     fit += 5 if has_term(row["title"], settings["intent_terms"]) else 0
