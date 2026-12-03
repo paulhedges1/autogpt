@@ -1,0 +1,12 @@
+# GetAnyAPI SEO_LLM_MENTIONS, keyword "cv", Google AI Overviews, UK (2826), 50 of 70,146 results, cost US$0.18, 3 Dec 2026
+# Top 10 by AI search volume (all 50 were job-board or employer searches; none were CV-writing questions)
+indeed|4090000
+linkedin|3350000
+jobs nhs|1500000
+indeed jobs|673000
+indeed job website|673000
+job sites indeed|673000
+job listings near me|550000
+jobs in civil service|550000
+unifrog|450000
+cv library website|246000
