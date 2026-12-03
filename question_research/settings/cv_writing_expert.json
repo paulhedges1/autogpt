@@ -1,0 +1,151 @@
+{
+  "topic": "CV writing expert",
+  "goal": "Find questions AI engines cite so cvmadebetter.com can answer them for visibility and traffic",
+  "markets": {
+    "UK": [
+      "gb",
+      "United Kingdom"
+    ],
+    "UAE": [
+      "ae",
+      "United Arab Emirates"
+    ],
+    "Saudi Arabia": [
+      "sa",
+      "Saudi Arabia"
+    ],
+    "Qatar": [
+      "qa",
+      "Qatar"
+    ]
+  },
+  "language": "English",
+  "keywords": [
+    "how to write a CV",
+    "CV review",
+    "CV vs resume",
+    "ATS-friendly CV",
+    "CV format UK",
+    "CV for Gulf jobs",
+    "CV for Dubai",
+    "CV for Saudi Arabia",
+    "Vision 2030 jobs",
+    "career change CV",
+    "graduate CV",
+    "cover letter help",
+    "CV writing service"
+  ],
+  "reddit_communities_to_check": [
+    "resumes",
+    "careerguidance",
+    "jobs",
+    "UKJobs",
+    "AskUK",
+    "dubai",
+    "UAE",
+    "saudiarabia",
+    "CVwriting",
+    "UAEjobseekers",
+    "DubaiJobs",
+    "saudiarabiajobs"
+  ],
+  "lemmy": {
+    "instances": [
+      "lemmy.world",
+      "lemmy.ml"
+    ],
+    "queries": [
+      "CV writing",
+      "resume help",
+      "ATS resume",
+      "job application CV",
+      "cover letter"
+    ]
+  },
+  "relevance_terms": [
+    "cv",
+    "resume",
+    "résumé",
+    "curriculum vitae",
+    "ats",
+    "cover letter",
+    "job application",
+    "job hunt",
+    "job search",
+    "interview"
+  ],
+  "noise_terms": [
+    "cv joint",
+    "cv boot",
+    "cv axle",
+    "osprey",
+    "grease",
+    "cv22",
+    "carburet"
+  ],
+  "gcc_terms": [
+    "dubai",
+    "uae",
+    "saudi",
+    "riyadh",
+    "qatar",
+    "doha",
+    "gulf",
+    "gcc",
+    "vision 2030",
+    "emirati",
+    "saudization",
+    "nitaqat",
+    "abu dhabi",
+    "kuwait",
+    "bahrain",
+    "oman"
+  ],
+  "uk_terms": [
+    "uk",
+    "british",
+    "britain",
+    "ukjobs",
+    "askuk"
+  ],
+  "relevant_communities": [
+    "CVwriting",
+    "resumes",
+    "Resume",
+    "ResumeTips",
+    "Pro_ResumeHelp",
+    "ResumeCoverLetterTips",
+    "JobSearchAndResumes"
+  ],
+  "exclude_communities": [
+    "sweden",
+    "emploi",
+    "aviscv"
+  ],
+  "intent_terms": [
+    "service",
+    "worth it",
+    "review",
+    "rate",
+    "roast",
+    "feedback",
+    "critic",
+    "ruthless",
+    "help",
+    "writer",
+    "professional",
+    "advice",
+    "tips",
+    "template"
+  ],
+  "archive_days": 180,
+  "strict_relevance_terms": [
+    "cv",
+    "cover letter",
+    "curriculum vitae",
+    "job application",
+    "job interview",
+    "résumé",
+    "ats resume"
+  ]
+}
